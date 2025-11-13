@@ -7,10 +7,21 @@
     <title>runmickyrun-web</title>
   </head>
   <body>
-    <div id="app">
-      <canvas id="gameCanvas" width="800" height="400"></canvas>
+  <div id="app">
+    <div class="ui">
+      <h1>RunMickyRun (Web)</h1>
+      <div class="buttons">
+        <button id="startBtn">Start</button>
+        <button id="pauseBtn">Pause</button>
+        <button id="restartBtn">Restart</button>
+      </div>
     </div>
-    <script type="module" src="/src/main.ts"></script>
-  </body>
+
+    <canvas id="gameCanvas" width="800" height="400"></canvas>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
 
 </html>

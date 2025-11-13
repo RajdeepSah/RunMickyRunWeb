@@ -1,0 +1,24 @@
+:root {
+  font-family: system-ui, sans-serif;
+  background-color: #111;
+  color: white;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+canvas {
+  border: 2px solid white;
+  background-color: #222;
+}
